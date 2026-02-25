@@ -1,0 +1,47 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Environment
+.env
+.python-version
+
+# Large data files — keep folder structure via .gitkeep, not content
+data/processed/*.png
+data/processed/*.jpg
+data/processed/*.jpeg
+data/tiles/images/**/*.png
+data/tiles/images/**/*.jpg
+data/tiles/labels/**/*.txt
+data/annotated/*.png
+data/annotated/*.jpg
+
+# Model weights (large binaries)
+models/weights/*.pt
+models/weights/*.pth
+models/weights/*.onnx
+
+# Database
+database/*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Outputs
+outputs/**/*
+!outputs/.gitkeep

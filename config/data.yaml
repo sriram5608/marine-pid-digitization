@@ -1,0 +1,38 @@
+# YOLOv8 Dataset Configuration
+# Update 'path' to the absolute path of your project root
+
+path: /Users/sriram/Developer/Pipeline processing
+
+train: data/tiles/images/train
+val:   data/tiles/images/val
+
+# Number of classes
+nc: 25
+
+# Class names — must match classes.txt exactly
+names:
+  0:  Butterfly_Valve
+  1:  Stop_Valve
+  2:  Glove_Valve
+  3:  Check_Valve
+  4:  Gate_Valve
+  5:  Quick_Closing_Valve
+  6:  Safety_Relief_Valve
+  7:  Control_Valve
+  8:  Piston_Valve
+  9:  3_Way_Valve
+  10: Magnetic_Solenoid_Valve
+  11: Steam_Trap
+  12: Pump_Centrifugal
+  13: Pump_Gear
+  14: Pump_Hand
+  15: Pump_Piston
+  16: Filter_Strainer
+  17: Tank_Reservoir
+  18: Level_Gauge
+  19: Flow_Meter
+  20: Pressure_Reducing_Valve
+  21: Pipe_Fitting_Reducer
+  22: Pipe_Fitting_Elbow
+  23: Flexible_Joint
+  24: Blind_Flange

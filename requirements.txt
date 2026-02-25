@@ -1,0 +1,45 @@
+# P&ID Digitization Tool — Python Dependencies
+# Install with: pip install -r requirements.txt
+#
+# Requires Python 3.11 (3.12+ breaks some packages; 3.14 breaks PaddlePaddle)
+# Setup: pyenv local 3.11.14 && python -m venv venv && source venv/bin/activate
+
+# Core Detection
+ultralytics>=8.0.0
+
+# OCR
+paddlepaddle>=2.5.0
+paddleocr>=2.7.0
+
+# Image Processing
+opencv-python>=4.8.0
+pdf2image>=1.16.0
+Pillow>=10.0.0
+scikit-image>=0.21.0
+
+# Tiled/Sliced Inference
+sahi>=0.11.0
+
+# Graph Analysis
+networkx>=3.0
+
+# Graph Database
+neo4j>=5.0.0
+
+# API
+fastapi>=0.100.0
+uvicorn>=0.23.0
+python-multipart>=0.0.6
+
+# Utilities
+numpy>=1.24.0
+matplotlib>=3.7.0
+pyyaml>=6.0
+tqdm>=4.65.0
+
+# Testing
+pytest>=7.4.0
+httpx>=0.24.0
+
+# Annotation Tool (optional — labelImg requires Python <= 3.11)
+# labelImg>=1.8.0

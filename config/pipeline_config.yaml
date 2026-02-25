@@ -1,0 +1,63 @@
+# Master configuration for the P&ID Digitization pipeline
+# All paths are relative to the project root
+
+project:
+  name: "Marine P&ID Digitization Tool"
+  version: "1.0.0"
+
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  tiles: "data/tiles"
+  annotated: "data/annotated"
+  models: "models/weights"
+  database: "database/pipeline.db"
+  outputs: "outputs"
+
+preprocessing:
+  pdf_dpi: 300
+  enhance: true
+  clahe_clip_limit: 2.0
+  clahe_grid_size: [8, 8]
+  denoise_strength: 10
+
+tiling:
+  tile_size: 640
+  overlap: 0.2
+  padding_color: 255     # white padding for edge tiles
+  min_tile_content: 0.1  # skip tiles that are >90% empty
+
+detection:
+  model_path: "models/weights/best.pt"
+  confidence_threshold: 0.3
+  iou_threshold: 0.45
+  use_sahi: true
+  sahi_slice_size: 640
+  sahi_overlap_ratio: 0.2
+  device: ""             # empty = auto (GPU if available, else CPU)
+
+ocr:
+  engine: "paddleocr"
+  language: "en"
+  use_angle_cls: true
+  use_gpu: false
+  label_max_distance: 150  # max pixel distance to associate label with component
+
+connections:
+  line_detection_method: "hough"
+  canny_threshold_low: 50
+  canny_threshold_high: 150
+  hough_threshold: 80
+  min_line_length: 50
+  max_line_gap: 20
+  component_proximity: 30
+
+patterns:
+  config_path: "config/patterns.yaml"
+  class_hierarchy_path: "config/class_hierarchy.yaml"
+  min_confidence: 0.5
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  reload: true

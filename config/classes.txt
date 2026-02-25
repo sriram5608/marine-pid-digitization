@@ -1,0 +1,157 @@
+================================================================================
+P&ID SYMBOL LIST - SUNGDONG SHIPBUILDING & MARINE ENGINEERING CO., LTD.
+SHIP NO: S2037/38 | DWG NO: 200M241001MB
+Extracted from Symbol List Pages 4-5 of 61
+================================================================================
+
+VALVES
+------
+1.  Butterfly Valve (Wafer Type)
+2.  Butterfly Valve (Flange Type or Lug)
+3.  Stop Valve (Union Joint)
+4.  Glove Valve (STR/ANG)
+5.  Screw Down Stop Check Valve (STR/ANG)
+6.  Lift Check Valve (STR/ANG)
+7.  Gate Valve
+8.  Hose Valve (STR/ANG)
+9.  Swing Check Valve
+10. Non Return Ball Without Spring
+11. Needle Valve
+12. Cock Valve
+13. Float Flow Cont. Valve
+14. Float Flow Cont. Check Valve
+15. Flow Cont. Disc/Diaphragm Valve
+16. 3-Way Ball Valve (T/L-Type)
+17. 3-Way Valve (T/L-Type)
+18. 3-Way Needle Valve (T/L-Type)
+19. Magnetic Valve (STR/ANG)
+20. Magnetic 3-Way Valve
+21. Electric Motor Valve
+22. Air Motor Valve
+23. Remote Hyd. Butterfly Valve
+24. Solenoid Valve
+25. Solenoid 3-Way Valve
+26. Wax Type 3-Way Valve
+27. Foot Valve
+28. Piston Valve (Cylinder Mechanism)
+29. Press. Regulating Valve
+30. Press. Reducing Valve
+31. Press. Cont. Regulat'g Valve
+32. Locking Valve (Open/Close)
+33. Safety/Relief Valve (STR/ANG)
+
+QUICK/SELF CLOSING VALVES
+-------------------------
+34. Quick Closing Pneu. Valve (STR/ANG)
+35. Quick Closing Hydr. Valve (STR/ANG)
+36. Quick Closing Wire Valve (STR/ANG)
+37. Self Closing Spring Valve (STR/ANG)
+
+TEMPERATURE CONTROL VALVES
+--------------------------
+38. Temp. Cont. Wax Type Valve
+39. Temp. Cont. 3-Way Wax Type Valve
+40. Temp. Cont. 3-Way Pneu. Valve
+41. Temp. Cont. 3-Way Piston Valve
+
+STORM VALVES
+------------
+42. Vert. Storm SDNR Valve (STR/ANG)
+43. Vert. Storm Swing Check Valve
+
+PUMPS
+-----
+44. Hydraulic Pump
+45. Centrifugal Pump
+46. Gear Pump
+47. Hand Pump
+48. Piston Pump
+49. Mono Pump
+
+LEVEL GAUGES & INSTRUMENTS
+--------------------------
+50. Level Gauge with Valve (Flat/Cylindrical Type)
+51. Level Gauge (Dial Float/Float Type)
+52. Dial Type Contens Level Gauge
+53. Level Gauge (Cylinderical Glass Type)
+54. Level Gauge (Flat Glass Type)
+55. Magnet Level Gauge
+56. Air Purge Type Level Gauge
+57. Flow Meter
+
+STRAINERS & FILTERS
+--------------------
+58. Y-Type Strainer
+59. Strainer Simplex
+60. Strainer Duplex
+61. Auto Filter with Manual By-Pass Strainer
+
+STEAM TRAPS
+-----------
+62. Disc Type Steam Trap
+63. Disc Type Steam Trap with Valve
+64. Float Type Steam Trap
+65. Float Type Steam Trap with Valve
+
+AIR VENTS & SOUNDING
+---------------------
+66. Goose Neck Type Air Vent (Without Wire Net)
+67. Goose Neck Type Air Vent (With Wire Net)
+68. Bonnet Type Air Vent Head
+69. Sounding Cap Self Clos'g Weight Without Self Clos'g Cock
+70. Sounding Cap Normal
+71. Sounding Cap Deck Piece
+72. Sounding Cap Self Clos'g Weight With Self Clos'g Cock
+73. Filling Cap
+
+SCUPPERS & DECK FITTINGS
+-------------------------
+74. Deck or Coaming Scupper
+75. Deck Stand (Manual Hydr. Valve)
+76. Scupper with Trap
+77. Sweat Scupper
+
+PIPE FITTINGS & CONNECTIONS
+----------------------------
+78. Orifice Plate
+79. Spool Piece
+80. Bell Mouth
+81. Blind Flange
+82. Boss
+83. Boss and Plug
+84. Sliding Expansion Joint
+85. Sleeve Coupling
+86. Bellows Coupling
+87. Coaming (With Drain Plug)
+88. Flexible Joint
+89. Reducer
+90. Branch
+91. Spectacle Flange (Normal Open/Close)
+92. Overboard
+93. Hopper / Hopper with Cover
+94. Hose Connector
+
+MISCELLANEOUS COMPONENTS
+-------------------------
+95. Mud Box
+96. Rose Box
+97. Sight Glass
+98. Deaerating
+99. Ejector
+100. Heating Coil
+101. Maker Supply
+
+LINE TYPES
+----------
+102. Steam Tracing with Insulation
+103. Insulation
+104. Hyd. Oil Pipe
+105. Control Air Pipe
+106. Capillary Tube
+107. Electric Cable
+108. Poly Pipe Line
+109. Deck (boundary marker)
+
+================================================================================
+TOTAL: 101 Component Symbols + 8 Line Types = 109 Distinct Symbol Types
+================================================================================
